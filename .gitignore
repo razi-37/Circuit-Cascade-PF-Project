@@ -1,0 +1,15 @@
+# Visual Studio build output
+Debug/
+Release/
+x64/
+.vs/
+*.exe
+*.obj
+*.pdb
+*.user
+*.ilk
+*.exp
+*.lib
+
+# Runtime data
+highscores.txt
